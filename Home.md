@@ -1,1 +1,1 @@
-[pierwsze](https://github.com/Morgaroth/mgr/wiki/Pierwsze-pomys%C5%82y)
+* [Pierwsze pomysły](https://github.com/Morgaroth/mgr/wiki/Pierwsze-pomys%C5%82y)
