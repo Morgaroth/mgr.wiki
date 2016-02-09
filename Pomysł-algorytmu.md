@@ -20,6 +20,7 @@
 
 * praca Joanny Patrzyk
 * Unconventional Models of Computation: Third International Conference, UMC 2002, Kobe, Japan, October 15-19, 2002.str 230+
+* [Cos podobnego do pozycji wyzej](http://arxiv.org/pdf/quant-ph/0201042.pdf)
 
 
 * ciężko znaleźć coś wgl w artykułach
