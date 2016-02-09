@@ -13,7 +13,22 @@
  * jeśli w słowniku nie ma pary do danego stanu, wówczas aplituda dla nieistniejącego stanu jest brane **0**
  * podane pary aplitud tworzą wektor dwuelementowy, który bez problemu mnoży się przez macierz operatora jednokubitowego
  * wynikowy wektor zawiera nowe aplitudy dla użytych stanów
+ * bramka 2/3-qbitowa na chwilę obecną jest tylko bramką *controlled* i zachowuje się analogicznie
   
+
+### Podparcie
+
+* praca Joanny Patrzyk
+* Unconventional Models of Computation: Third International Conference, UMC 2002, Kobe, Japan, October 15-19, 2002.str 230+
+
+
+* ciężko znaleźć coś wgl w artykułach
+
+### Inne
+
+* jest z użyciem OpenMP, ale nie zrozumiałem zbyt wiele, no i nijak ma się do oszczędzania miejsca
+
+
   
 ## adaptacja algorytmu bazowego na środowisko aktorów
 
