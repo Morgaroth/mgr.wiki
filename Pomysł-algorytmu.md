@@ -1,7 +1,7 @@
  
 ## algorytm bazowy
 
- algorytm opisany przez Joannę Patrzyk w swojej pracy magisterskiej
+#### algorytm opisany przez Joannę Patrzyk w swojej pracy magisterskiej
 
  * możliwe stany rejestru N-qbitowego przechowywane w słowniku
  * o kluczach będących nazwami stanów: |01010..>
@@ -14,33 +14,29 @@
  * podane pary aplitud tworzą wektor dwuelementowy, który bez problemu mnoży się przez macierz operatora jednokubitowego
  * wynikowy wektor zawiera nowe aplitudy dla użytych stanów
  * bramka 2/3-qbitowa na chwilę obecną jest tylko bramką *controlled* i zachowuje się analogicznie
-  
 
 ### Podparcie
 
 * praca Joanny Patrzyk
 * Unconventional Models of Computation: Third International Conference, UMC 2002, Kobe, Japan, October 15-19, 2002.str 230+
-* [Cos podobnego do pozycji wyzej](http://arxiv.org/pdf/quant-ph/0201042.pdf)
-
+* [cos podobnego do pozycji wyzej](http://arxiv.org/pdf/quant-ph/0201042.pdf)
 
 * ciężko znaleźć coś wgl w artykułach
 
 ### Inne
 
 * jest z użyciem OpenMP, ale nie zrozumiałem zbyt wiele, no i nijak ma się do oszczędzania miejsca
-
-
   
 ## adaptacja algorytmu bazowego na środowisko aktorów
 
- założenia:
+#### Założenia:
  
  * aktor może być odpowiedzialny za jeden stan o niezerowej amplitudzie
  * nazwa aktora jest jednoczenie stanem, np 0001, 1010, ...
  * Akka udostępnia mechanizm ActorSelection
  * aktor jest świadom stanu, który reprezentuje
  
- algorytm aplikacji bramki na rejestrze qbitowym:
+#### Algorytm aplikacji bramki na rejestrze qbitowym:
  
  * wysłanie informacji (operator + numery qbitów na których ma być wykonany)
  * wykonanie bramki 1-qbitowej aktor:
@@ -58,9 +54,15 @@
     * samopogrupowanie aktorów we czwórki
     * wymiana aplitud miedzy nimi interesowanymi aktorami
     * obliczenie nowych aplitud dla stanów
-    
-    
- algorytm wykonania algorytmu złożonego z listy bramek:
+
+#### Algorytm wykonania algorytmu złożonego z listy bramek:
  
  * wykonanie synchroniczne wszystkich bramek z listy
- * -------------------------------------------------
+
+
+#### Pomysły na ulepszenie zarządzania pamięcią
+
+[źródło str 9](http://arxiv.org/pdf/quant-ph/9804039.pdf)
+
+Nie do końca rozumiem ich strukturę do trzymania stanów rejestru, ale mają pomysł jak to jeszcze
+zoptymalizować.
