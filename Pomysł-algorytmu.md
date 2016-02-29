@@ -46,7 +46,7 @@
     * wynajduje aktora do pary po nazwie i wysyła mu swoją amplitudę
     * otrzymuje wartość od aktora z pary wartość i oblicza nową wartość swojej amplitudy
     * sprawdza czy jego amplituda nie jest zbyt mała, jeśli jest, umiera
-    * w przypadku gdy drugim aktorem z pary jest aktor nieistniejący zgłasza się specjalny aktor obsługujący tą 
+    * w przypadku gdy drugim aktorem z pary jest aktor nieistniejący zgłasza się specjalny aktor obsługujący tę 
     sytuację
 
  * wykonanie bramki dwukubitowej: algorytm analogiczny do bramki 1-qbitowej

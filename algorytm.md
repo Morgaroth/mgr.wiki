@@ -20,6 +20,18 @@ Symulator składać się będzie z:
 
 ![Simulator](http://i.imgur.com/9naA2hY.png)
 
-###### Schemat części serwerowej
+###### Schemat komputera kwantowego
+
+![Computer](http://i.imgur.com/OoS6fBQ.png)
+
+###### Schemat serwera
+
+![Imgur](http://i.imgur.com/1pYDoeK.png)
  
- 
+###### Schemat komunikacji z użytkownikiem
+
+![Imgur](http://i.imgur.com/drkR1kX.png)
+
+###### Schemat algorytmu wykonania bramki
+
+![Imgur](http://i.imgur.com/RINrwOc.png)
