@@ -15,6 +15,6 @@ Symulator składać się będzie z:
     * monitorowania stanu komputera kwantowego
     
     
-[[images/quantum-simulator-high-view.svg]]
+![Simulator](images/quantum-simulator-high-view.svg)
 
 test
