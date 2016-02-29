@@ -14,7 +14,7 @@ Symulator składać się będzie z:
     * odbierania zleceń wykonania bramki
     * monitorowania stanu komputera kwantowego
     
-
-<iframe frameborder="0" style="width:100%;height:49px" src="https://www.draw.io/?chrome=0&db=0&od=0#G0B-5cAArGf0rYSXFQTGpCOHp0cGs"></iframe>
+    
+[[images/quantum-simulator-high-view.svg]]
 
 test
