@@ -50,6 +50,8 @@ Aktor reprezentuje jeden ze stanów rejestru kwantowego, posiada:
  * każdy aktor w rejestrze:
     * odbiera zlecenie wykonania operatora i numer qbitu
     * oblicza nazwę aktora do pary bazując na swoim stanie
+        * aktor znając swoją nazwę i numer q-bitu, na którym operator ma być wykonany,
+        zamieniając bit w swojej nazwie otrzymuje nazwę stanu przeciwnego
     * wynajduje aktora do pary po nazwie i wysyła mu swoją amplitudę
         * używając ActorSelection
     * otrzymuje wartość od aktora z pary wartość i oblicza nową wartość swojej amplitudy
