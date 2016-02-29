@@ -44,7 +44,7 @@ Aktor reprezentuje jeden ze stanów rejestru kwantowego, posiada:
 
 ###### Schemat algorytmu wykonania bramki
 
-![Imgur](http://i.imgur.com/RINrwOc.png)
+![Imgur](http://i.imgur.com/QNn46gn.png)
 
  * wysłanie informacji (operator + numery qbitów, na których ma być wykonany) do wszystkich aktorów rejestru
  * każdy aktor w rejestrze:
