@@ -1,5 +1,3 @@
-## algorytm
-
 ### struktura symulatora
 
 Symulator składać się będzie z:
