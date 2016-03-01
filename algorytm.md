@@ -5,17 +5,17 @@
 Symulator składać się będzie z:
 
 * rodziny aktorów budujących rejestr kwantowy, w szczególności:
-    * aktorzy odpowiadają za niezerowe stany rejestru
-    * istnieją aktorzy zarządzajacy:
+    * aktoróœ odpowiadających za niezerowe stany rejestru
+    * aktorów zarządzajacych:
         * aktor tworzący aktora z zerową amplitudą stanu
-        <!--* aktor realizujący wykonanie aplikacji bramki-->
 
 * modułu komunikacji z komputerem kwantowym przez protokół HTTP
     * odbierania zleceń wykonania bramki
     * monitorowania stanu komputera kwantowego
     
-    
-    
+* w przyszłości
+    * komunikacja z użytkownikiem asynchroniczna (przez WebSocket zamiast HTTP)
+        
 ###### Poglądowy schemat całości projektu symulatora
 
 ![Simulator](http://i.imgur.com/9naA2hY.png)
