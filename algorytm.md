@@ -16,7 +16,7 @@ Symulator składać się będzie z:
     
     
     
-###### Poglądowy schemat całości symulatora
+###### Poglądowy schemat całości projektu symulatora
 
 ![Simulator](http://i.imgur.com/9naA2hY.png)
 
@@ -24,7 +24,7 @@ Symulator składać się będzie z:
 
 ![Computer](http://i.imgur.com/OoS6fBQ.png)
 
-###### Schemat serwera
+###### Schemat aplikacji serwera
 
 ![Imgur](http://i.imgur.com/1pYDoeK.png)
  
@@ -36,7 +36,7 @@ Symulator składać się będzie z:
 
 Aktor reprezentuje jeden ze stanów rejestru kwantowego, posiada:
 
-* nazwę, którą jest ten stan, np 
+* nazwę, którą jest ten stan, np:
     * <b>1010111001</b> => (akka://quide/user/comp1/1010111001), 
     * <b>1001</b> => (akka://quide/user/comp1/1001)
     * <b>100</b> => (akka://quide/user/comp1/100)
@@ -46,16 +46,21 @@ Aktor reprezentuje jeden ze stanów rejestru kwantowego, posiada:
 
 ![Imgur](http://i.imgur.com/QNn46gn.png)
 
- * wysłanie informacji (operator + numery qbitów, na których ma być wykonany) do wszystkich aktorów rejestru
+ * wysłanie informacji do wszystkich aktorów rejestru
+    * jaki operator
+    * numer q-bitu, na którym ma być wykonany
  * każdy aktor w rejestrze:
     * odbiera zlecenie wykonania operatora i numer qbitu
     * oblicza nazwę aktora do pary bazując na swoim stanie
         * aktor znając swoją nazwę i numer q-bitu, na którym operator ma być wykonany,
-        zamieniając bit w swojej nazwie otrzymuje nazwę stanu przeciwnego
+        zamieniając bit w swojej nazwie na przeciwny otrzymuje nazwę stanu przeciwnego
     * wynajduje aktora do pary po nazwie i wysyła mu swoją amplitudę
         * używając ActorSelection
-    * otrzymuje wartość od aktora z pary wartość i oblicza nową wartość swojej amplitudy
+    * otrzymuje wartość od aktora z pary i oblicza nową wartość swojej amplitudy
     * sprawdza czy jego amplituda nie jest zbyt mała, jeśli jest, umiera
  * w przypadku gdy drugim aktorem z pary jest aktor nieistniejący zgłasza się specjalny aktor obsługujący tę 
     sytuację 
-    * z użyciem mechanizmu dead-letters udostępnianego przez Akkę
+    * z użyciem mechanizmu dead-letters udostępnianego przez Akkę, będzie 
+    osobny aktor zapisany na powiadomienia o dead-letters, który dowie się, że 
+    wysłana wiadomość z aktora nie trafiłą do drugiego w parze (bo ten nie istnieje)
+    i zainicjalizuje go
